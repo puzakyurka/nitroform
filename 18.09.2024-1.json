@@ -1,0 +1,25 @@
+{
+    "name": "Scott Gonzalez",
+    "age": 92,
+    "address": {
+        "street": "Mooney Grove",
+        "city": "Port Christopher",
+        "state": "Louisiana",
+        "zip": "55515"
+    },
+    "contact": {
+        "phone": "572.593.6156x7654",
+        "servicePhone": "800837191"
+    },
+    "birthday": "1933-19-07",
+    "ip": "193.216.238.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Ahead behavior firm place middle. Field heart sing kid whole during gun.\nTeacher kind ten. Trial design member. Personal system ball nice bill dark.",
+        "bio": "Security detail take activity rest though interview. Task reality true. Really beyond charge.\nOnce black move situation. Son material than.\nFear alone let financial social civil technology."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
