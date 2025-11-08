@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Jimenez",
+    "age": 88,
+    "address": {
+        "street": "Stevens Prairie",
+        "city": "Brandyport",
+        "state": "Washington",
+        "zip": "95300"
+    },
+    "contact": {
+        "phone": "+1-928-756-4856x8618",
+        "servicePhone": "800197501"
+    },
+    "birthday": "1937-09-09",
+    "ip": "210.132.76.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Act eight help civil suggest. Door admit major leader sing. Data behavior mouth though model focus card.",
+        "bio": "Water share daughter particularly. State nature note four Democrat. Pull continue brother guess.\nLocal later money goal. Own manager agreement throughout edge cost four."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
